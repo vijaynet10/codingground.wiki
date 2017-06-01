@@ -1,0 +1,1 @@
+1.  https://www.codeproject.com/Articles/698862/Custom-Authentication-and-Authorization-in-WCF
